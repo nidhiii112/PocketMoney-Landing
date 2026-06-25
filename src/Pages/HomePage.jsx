@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
-import Stats from "../components/Stats";
+import Stats from "../components/stats";
 import Services from "../components/service";
 import HowItWorks from "../components/HowItWorks";
 import Reviews from "../components/Reviews";
