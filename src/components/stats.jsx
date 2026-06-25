@@ -24,7 +24,7 @@ function Stats() {
   ];
 
   return (
-    <section id={id} className="bg-white py-20 scroll-mt-20">
+    <section id={id} className="bg-white py-25 scroll-mt-20">
       <div className="max-w-5xl mx-auto px-4">
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">

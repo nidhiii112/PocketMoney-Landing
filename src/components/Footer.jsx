@@ -14,6 +14,8 @@ import {
   FaXTwitter,
 } from "react-icons/fa6";
 import { Link } from "react-router-dom";
+import logo from "../assets/logo-new.png";
+import googlePlay from "../assets/google-play.png";
 
 function Footer() {
     const id = "footer-section";
@@ -30,7 +32,7 @@ function Footer() {
 
             <div className="w-24 h-24 bg-white rounded-3xl flex items-center justify-center">
               <img
-                src="/src/assets/logo-new.png"
+                src={logo}
                 alt="Pocketmoney Logo"
                 className="w-14 object-contain"
               />

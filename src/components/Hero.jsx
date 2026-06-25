@@ -6,7 +6,7 @@ function Hero() {
   return (
 <div 
 id="hero"
-className="bg-[#F5F7FF] pt-20 flex items-start scroll-mt-20 "> 
+className="bg-[#F5F7FF] pt-30 pb-20 flex items-start scroll-mt-20 "> 
          <div className="max-w-7xl mx-auto px-6 w-full">
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">

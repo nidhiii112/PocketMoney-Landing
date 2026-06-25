@@ -65,7 +65,7 @@ const handleLogin = async (e) => {
 
         <div className="absolute top-10 left-10">
           <div className="px-6 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
-            <span className="font-semibold text-lg">PayEase</span>
+            <span className="font-semibold text-lg">PocketMoney</span>
           </div>
         </div>
 

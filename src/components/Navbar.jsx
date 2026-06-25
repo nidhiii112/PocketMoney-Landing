@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import logo from "../assets/logo-new.png";
 function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg border-b border-gray-100">
@@ -9,7 +10,7 @@ function Navbar() {
           <div className="flex items-center gap-3">
 
            <img
-             src="/src/assets/logo-new.png"
+             src={logo}
              alt="PocketMoney Logo"
              className="h-30 w-30 object-contain"
              style={{ paddingLeft: "3rem" }}

@@ -100,7 +100,7 @@ function Register() {
           <div className="flex flex-col justify-center max-w-lg">
 
             <h1 className="text-6xl font-bold leading-tight">
-              Join PayEase
+              Join PocketMoney
               <br />
               Today!
             </h1>

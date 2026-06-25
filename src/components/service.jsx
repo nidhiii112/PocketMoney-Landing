@@ -12,6 +12,7 @@ import {
   Wallet,
   Landmark,
 } from "lucide-react";
+import logo from "../assets/logo-new.png";
 
 function Services() {
   const id = "services";
@@ -67,7 +68,7 @@ function Services() {
   ];
 
   return (
-    <section id={id} className="bg-[#F5F7FF] py-2 scroll-mt-20">
+    <section id={id} className="bg-[#F5F7FF] py-20 scroll-mt-20">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Heading */}
@@ -191,7 +192,7 @@ function Services() {
 
                 <div className="flex justify-center">
                   <img
-                    src="/src/assets/logo-new.png"
+                    src={logo}
                     alt="Logo"
                     className="h-8 object-contain"
                   />
