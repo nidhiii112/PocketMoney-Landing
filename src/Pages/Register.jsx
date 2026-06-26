@@ -81,16 +81,16 @@ function Register() {
         <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-gradient-to-br from-blue-700 via-indigo-700 to-purple-700 text-white p-12">
 
           {/* Logo */}
-          <div className="absolute top-10 left-10 z-20">
-            <div className="px-6 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
+          <div className="absolute top-10 left-5 z-20">
+            <div className="px-5 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
               <span className="font-bold text-lg">
-                ⚡ PayEase
+                ⚡ PocketMoney Square
               </span>
             </div>
           </div>
 
           {/* Payment Success Card */}
-          <div className="absolute top-20 right-10">
+          <div className="absolute top-30 right-10">
             <div className="px-5 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
               ✅ Payment of ₹239 successful
             </div>
@@ -100,8 +100,8 @@ function Register() {
           <div className="flex flex-col justify-center max-w-lg">
 
             <h1 className="text-6xl font-bold leading-tight">
-              Join PocketMoney
-              <br />
+              Join PocketMoney Square
+             
               Today!
             </h1>
 

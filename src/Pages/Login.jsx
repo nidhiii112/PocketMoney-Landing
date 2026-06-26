@@ -65,13 +65,13 @@ const handleLogin = async (e) => {
 
         <div className="absolute top-10 left-10">
           <div className="px-6 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
-            <span className="font-semibold text-lg">PocketMoney</span>
+            <span className="font-semibold text-lg">PocketMoney Square</span>
           </div>
         </div>
 
         <div className="flex flex-col justify-center max-w-lg">
 
-          <div className="absolute top-15 right-5">
+          <div className="absolute top-25 right-5">
         <div className="px-5 py-3 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20">
             ✅ Payment of ₹239 successful
         </div>
