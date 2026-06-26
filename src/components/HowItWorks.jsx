@@ -16,7 +16,7 @@ function HowItWorks() {
       number: "03",
       title: "Make Payment",
       description:
-        "Pay securely via UPI, card, or your PayEase wallet.",
+        "Pay securely via UPI, card, or your PocketMoney Square wallet.",
     },
     {
       number: "04",

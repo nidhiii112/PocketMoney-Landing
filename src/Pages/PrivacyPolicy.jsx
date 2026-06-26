@@ -188,41 +188,60 @@ function PrivacyPolicy() {
               </div>
 
          <p className="text-slate-600 leading-8">
-  We collect or receive information you provide when you apply, use or sign up for/on a Digital Seva Kendra AEPS/MATM/POS/QR/PG/Acquiring or other Services, go through our identity or account verification process, authenticate into your account, communicate with us, answer our surveys, upload content, or otherwise use the Services.
+  We collect or receive information you provide when you apply, use or sign up for/on a 
+  PocketMoney Square AEPS Acquiring or other Services, go through our identity or account verification process,
+   authenticate into your account, communicate with us, answer our surveys, upload content, or otherwise use 
+   the Services.
 </p>
 
 <h3 className="text-xl font-semibold mt-6">
-  We collect or receive information about you when you use our AEPS/MATM/Acquiring and/or Services, including:
+  We collect or receive information about you when you use our AEPS Acquiring and/or Services, including:
 </h3>
 
 <ul className="list-disc list-outside ml-8 mt-4 space-y-4 text-slate-600 leading-8">
   <li>
-    <strong>Identification Information:</strong> Your name; email address; mailing address; mobile/phone number; photograph; birthdate; passport, driver's license, PAN, or other government-issued identification; or other historical, contact, and demographic 
-    information when you apply, use or sign up for a Digital Seva Kendra AEPS/MATM/Acquiring and/or other Services, signature, and authentication credentials (for example, information you use to login to your account), including IP address.
+    <strong>Identification Information:</strong> Your name; email address; mailing address; mobile/phone 
+    number; passport, driving license, PAN, or other government-issued identification;
+     or other historical, contact, and demographic 
+    information when you apply, use or sign up for a Pocket Money Square AEPS Acquiring and/or other Services,
+     signature, and authentication credentials (for example, information you use to login to your account),
+      including IP address.
   </li>
 
   <li>
-    <strong>Background Information:</strong> To the extent permitted by applicable laws, we may obtain background check reports from public records of criminal convictions and arrest records. We may use your information, including your full name, government-issued
+    <strong>Background Information:</strong> To the extent permitted by applicable laws, we may obtain 
+    background check reports from public records of criminal convictions and arrest records. We may use 
+    your information, including your full name, government-issued
      identification number, and date of birth, to obtain such reports.
   </li>
 
   <li>
-    <strong>Financial Information:</strong> Information such as bank account, payment card numbers, credit reports, and other publicly available information.
+    <strong>Financial Information:</strong> Information such as bank account, payment card numbers, 
+    credit reports, and other publicly available information.
   </li>
 
   <li>
-    <strong>Credit, Compliance and Fraud:</strong> Information about you from third parties in connection with any credit investigation, credit eligibility, identity or account verification process, fraud detection process, or collection procedure, or as may otherwise be required by applicable law. This includes, without limitation, the receipt and exchange of account or credit-related information with any credit reporting agency or credit bureau, where lawful, and any person or corporation with whom you have had, currently have,
-     or may have a financial relationship, including without limitation past, present, and future places of employment, financial institutions, and personal reporting agencies.
+    <strong>Credit, Compliance and Fraud:</strong> Information about you from third parties in connection
+     with any credit investigation, credit eligibility, identity or account verification process, fraud 
+     detection process, or collection procedure, or as may otherwise be required by applicable law. This
+      includes, without limitation, the receipt and exchange of account or credit-related information with 
+      any credit reporting agency or credit bureau, where lawful, and any person or corporation with whom
+       you have had, currently have,
+     or may have a financial relationship, including without limitation past, present, and 
+     future places of employment, financial institutions, and personal reporting agencies.
   </li>
 
   <li>
-    <strong>Transaction Information:</strong> When you use our AEPS/MATM/POS/QR/PG Acquiring and/or other Services to make, accept, request, or record payments, we receive information about when and where the transactions occur, the names of the transacting parties, a 
-    description of the transactions, the payment or transfer amounts, billing and shipping information, and the devices and payment methods used to complete the transactions.
+    <strong>Transaction Information:</strong> When you use our AEPS Acquiring and/or other Services to make,
+     accept, request, or record payments, we receive information about when and where the transactions occur,
+      the names of the transacting parties, a description of the transactions, the payment or transfer amounts,
+       billing and shipping information, and the devices and payment methods used to complete the transactions.
   </li>
 
   <li>
-    <strong>Other Information You Provide:</strong> Information that you voluntarily provide to us, including any survey responses; participation in contests, promotions, or other prospective
-     seller marketing forms or devices; suggestions for improvements; referrals; or any other actions performed on the Services.
+    <strong>Other Information You Provide:</strong> Information that you voluntarily provide to us, including
+     any survey responses; participation in contests, promotions, or other prospective seller marketing forms
+    or devices; suggestions for improvements; referrals; or any other actions performed on the Services.
   </li>
 </ul>
 
@@ -250,9 +269,10 @@ function PrivacyPolicy() {
 
               <p className="text-slate-600 leading-8">
 
-                  We collect personal information that you voluntarily provide when you create an account, access our services,
-                   complete verification procedures, or communicate with us. This information enables us to verify your identity, 
-                   provide secure payment services, comply with legal obligations, and enhance your overall experience with PocketMoney.
+                  We collect personal information that you voluntarily provide when you create an account, 
+                  access our services, complete verification procedures, or communicate with us. This 
+                  information enables us to verify your identity, provide secure payment services, comply 
+                  with legal obligations, and enhance your overall experience with PocketMoney.
 
 
               </p>
@@ -261,18 +281,17 @@ function PrivacyPolicy() {
 
                 <li>Full name, date of birth, and gender.</li>
 
-  <li>Email address, mobile number, and residential address.</li>
+                <li>Email address, mobile number, and residential address.</li>
 
-  <li>Government-issued identification details (such as Aadhaar, PAN, Passport, or Driving License) for identity verification.</li>
+                <li>Government-issued identification details (such as Aadhaar, PAN, Passport, or Driving License) for identity verification.</li>
 
-  <li>Account login credentials, including username and encrypted password.</li>
+                <li>Account login credentials, including username and encrypted password.</li>
 
-  <li>Profile information, profile photo, and account preferences.</li>
+                <li>Profile information, profile photo, and account preferences.</li>
 
-  <li>Communication details submitted through customer support, feedback forms, or contact requests.</li>
+                <li>Communication details submitted through customer support, feedback forms, or contact requests.</li>
 
               </ul>
-
             </motion.div>
 
             {/* PAYMENT */}
@@ -308,15 +327,15 @@ function PrivacyPolicy() {
 
                  <li>Bank account details required for payment processing and settlements.</li>
 
-  <li>Debit card, credit card, or UPI payment information submitted during transactions.</li>
+                  <li>Debit card, credit card, or UPI payment information submitted during transactions.</li>
 
-  <li>Transaction history, including payment amount, date, time, and transaction status.</li>
+                  <li>Transaction history, including payment amount, date, time, and transaction status.</li>
 
-  <li>Billing details, payment preferences, and selected payment methods.</li>
+                  <li>Billing details, payment preferences, and selected payment methods.</li>
 
-  <li>Wallet balance, recharge records, and payment confirmations.</li>
+                  <li>Wallet balance, recharge records, and payment confirmations.</li>
 
-  <li>Information received from payment gateways and banking partners to complete and secure transactions.</li>
+                  <li>Information received from payment gateways and banking partners to complete and secure transactions.</li>
 
               </ul>
 
@@ -347,15 +366,15 @@ function PrivacyPolicy() {
               <ul className="list-disc ml-8 mt-5 space-y-2 text-slate-600">
                 <li>Device model and hardware specifications.</li>
 
-  <li>Operating system name and version.</li>
+              <li>Operating system name and version.</li>
 
-  <li>Device name and unique device identifiers.</li>
+              <li>Device name and unique device identifiers.</li>
 
-  <li>Mobile network and internet connection details.</li>
+              <li>Mobile network and internet connection details.</li>
 
-  <li>IP address, browser type, and device settings.</li>
+              <li>IP address, browser type, and device settings.</li>
 
-  <li>Information about how your device interacts with our services.</li>
+              <li>Information about how your device interacts with our services.</li>
               </ul>
 
             </motion.div>
@@ -378,7 +397,7 @@ function PrivacyPolicy() {
               </div>
 
               <p className="text-slate-600 leading-8">
-                  PocketMoney uses the information we collect to deliver, maintain, and improve our digital payment services.
+                  PocketMoney Square uses the information we collect to deliver, maintain, and improve our digital payment services.
                    Your information helps us verify your identity, process transactions securely, provide customer support, 
                    comply with legal requirements, and enhance the overall user experience while protecting our platform from 
                    unauthorized access and fraudulent activities.
@@ -388,19 +407,19 @@ function PrivacyPolicy() {
               <ul className="list-disc ml-8 mt-5 space-y-2 text-slate-600">
                 <li>To create, manage, and maintain your PocketMoney account.</li>
 
-  <li>To process payments, recharges, bill payments, and other financial transactions securely.</li>
+              <li>To process payments, recharges, bill payments, and other financial transactions securely.</li>
 
-  <li>To verify your identity and complete KYC or account authentication procedures.</li>
+              <li>To verify your identity and complete KYC or account authentication procedures.</li>
 
-  <li>To detect, prevent, and investigate fraud, unauthorized activities, and security threats.</li>
+              <li>To detect, prevent, and investigate fraud, unauthorized activities, and security threats.</li>
 
-  <li>To communicate important updates, transaction notifications, service announcements, and customer support responses.</li>
+              <li>To communicate important updates, transaction notifications, service announcements, and customer support responses.</li>
 
-  <li>To comply with applicable laws, regulatory requirements, and legal obligations.</li>
+              <li>To comply with applicable laws, regulatory requirements, and legal obligations.</li>
 
-  <li>To improve our website, mobile application, products, and overall user experience.</li>
+              <li>To improve our website, mobile application, products, and overall user experience.</li>
 
-  <li>To analyze usage trends and enhance the performance, reliability, and security of our services.</li>
+              <li>To analyze usage trends and enhance the performance, reliability, and security of our services.</li>
               </ul>
 
             </motion.div>
@@ -422,7 +441,7 @@ function PrivacyPolicy() {
               </div>
 
               <p className="text-slate-600 leading-8">
-                  PocketMoney respects your privacy and does not sell or rent your personal information to third parties. However, 
+                  PocketMoney Square respects your privacy and does not sell or rent your personal information to third parties. However, 
                   we may share your information with trusted partners, service providers, financial institutions, or regulatory 
                   authorities when necessary to provide our services, comply with legal obligations, enhance security, or protect the 
                   rights and interests of our users and the platform.
@@ -432,15 +451,15 @@ function PrivacyPolicy() {
               <ul className="list-disc ml-8 mt-5 space-y-2 text-slate-600">
                 <li>With payment gateways, banks, and financial institutions to process transactions securely.</li>
 
-  <li>With trusted third-party service providers who assist in operating, maintaining, and improving our services.</li>
+              <li>With trusted third-party service providers who assist in operating, maintaining, and improving our services.</li>
 
-  <li>With government authorities, regulators, or law enforcement agencies when required by applicable laws or legal processes.</li>
+              <li>With government authorities, regulators, or law enforcement agencies when required by applicable laws or legal processes.</li>
 
-  <li>To prevent, detect, investigate, and respond to fraud, security incidents, or unauthorized activities.</li>
+              <li>To prevent, detect, investigate, and respond to fraud, security incidents, or unauthorized activities.</li>
 
-  <li>During business transfers such as mergers, acquisitions, restructuring, or sale of assets, where permitted by law.</li>
+              <li>During business transfers such as mergers, acquisitions, restructuring, or sale of assets, where permitted by law.</li>
 
-  <li>With your consent or at your direction for specific services or integrations requested by you.</li>
+              <li>With your consent or at your direction for specific services or integrations requested by you.</li>
               </ul>
 
             </motion.div>
@@ -463,7 +482,7 @@ function PrivacyPolicy() {
               </div>
 
               <p className="text-slate-600 leading-8">
-                  PocketMoney is committed to protecting your personal and financial information through industry-standard security
+                  PocketMoney Square is committed to protecting your personal and financial information through industry-standard security
                    measures. We implement appropriate technical, administrative, and organizational safeguards to prevent unauthorized
                     access, disclosure, alteration, or destruction of your data while ensuring the confidentiality and integrity of our 
                     services.
@@ -504,7 +523,7 @@ function PrivacyPolicy() {
               </div>
 
               <p className="text-slate-600 leading-8">
-                  PocketMoney uses cookies and similar tracking technologies to enhance your browsing experience, improve the
+                  PocketMoney Square uses cookies and similar tracking technologies to enhance your browsing experience, improve the
                    functionality of our website and services, and better understand how users interact with our platform. These
                     technologies help us remember your preferences, maintain secure sessions, analyze website performance, and deliver
                      a more personalized experience.
@@ -514,15 +533,15 @@ function PrivacyPolicy() {
               <ul className="list-disc ml-8 mt-5 space-y-2 text-slate-600">
                  <li>To remember your login session and account preferences for a seamless user experience.</li>
 
-  <li>To analyze website traffic, user behavior, and platform performance through analytics tools.</li>
+                <li>To analyze website traffic, user behavior, and platform performance through analytics tools.</li>
 
-  <li>To improve website functionality, loading speed, and overall service quality.</li>
+                <li>To improve website functionality, loading speed, and overall service quality.</li>
 
-  <li>To maintain the security of your account and detect suspicious or unauthorized activities.</li>
+                <li>To maintain the security of your account and detect suspicious or unauthorized activities.</li>
 
-  <li>To personalize content, features, and recommendations based on your preferences.</li>
+                <li>To personalize content, features, and recommendations based on your preferences.</li>
 
-  <li>To measure the effectiveness of marketing campaigns and improve customer engagement.</li>
+                <li>To measure the effectiveness of marketing campaigns and improve customer engagement.</li>
               </ul>
 
             </motion.div>
@@ -544,7 +563,7 @@ function PrivacyPolicy() {
               </div>
 
               <p className="text-slate-600 leading-8">
-                  PocketMoney may engage trusted third-party service providers to support the operation, maintenance, and enhancement
+                  PocketMoney Square may engage trusted third-party service providers to support the operation, maintenance, and enhancement
                    of our platform. These third parties assist us in delivering secure payment services, identity verification, analytics,
                     customer support, and other essential business functions. We ensure that such providers access your information only
                      to the extent necessary to perform their services and are obligated to protect your data in accordance with
@@ -555,15 +574,15 @@ function PrivacyPolicy() {
               <ul className="list-disc ml-8 mt-5 space-y-2 text-slate-600">
                 <li>Payment gateways and banking partners for processing secure financial transactions.</li>
 
-  <li>Identity verification and KYC service providers to comply with regulatory requirements.</li>
+              <li>Identity verification and KYC service providers to comply with regulatory requirements.</li>
 
-  <li>Cloud hosting and infrastructure providers for secure data storage and platform availability.</li>
+              <li>Cloud hosting and infrastructure providers for secure data storage and platform availability.</li>
 
-  <li>Analytics and performance monitoring services to improve the functionality and user experience of PayEase.</li>
+              <li>Analytics and performance monitoring services to improve the functionality and user experience of PayEase.</li>
 
-  <li>Customer support and communication platforms for handling user inquiries and service notifications.</li>
+              <li>Customer support and communication platforms for handling user inquiries and service notifications.</li>
 
-  <li>Government authorities or regulatory bodies when disclosure is required by applicable laws or legal obligations.</li>
+              <li>Government authorities or regulatory bodies when disclosure is required by applicable laws or legal obligations.</li>
               </ul>
 
             </motion.div>
@@ -593,18 +612,18 @@ function PrivacyPolicy() {
               <ul className="list-disc ml-8 mt-5 space-y-2 text-slate-600">
                 <li>You have the right to access the personal information we hold about you.</li>
 
-  <li>You may request the correction or updating of any inaccurate or incomplete personal information.</li>
+              <li>You may request the correction or updating of any inaccurate or incomplete personal information.</li>
 
-  <li>You can request the deletion of your personal information, subject to applicable legal and regulatory requirements.</li>
+              <li>You can request the deletion of your personal information, subject to applicable legal and regulatory requirements.</li>
 
-  <li>You have the right to withdraw your consent for certain data processing activities where consent is the legal basis.</li>
+              <li>You have the right to withdraw your consent for certain data processing activities where consent is the legal basis.</li>
 
-  <li>You may opt out of receiving promotional emails, notifications, or marketing communications from PayEase at any time.</li>
+              <li>You may opt out of receiving promotional emails, notifications, or marketing communications from Pocket Money at any time.</li>
 
-  <li>You have the right to request a copy of your personal information in accordance with applicable data protection laws.</li>
+              <li>You have the right to request a copy of your personal information in accordance with applicable data protection laws.</li>
 
-  <li>You may contact our support team if you have any concerns regarding the collection, use, or security of your personal information.</li>
-              </ul>
+              <li>You may contact our support team if you have any concerns regarding the collection, use, or security of your personal information.</li>
+                  </ul>
 
             </motion.div>
 

@@ -199,7 +199,7 @@ function Services() {
                 </div>
 
                 <h3 className="text-center mt-8 text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                  PocketMoney
+                  PocketMoney Square
                 </h3>
 
                 {/* App Grid */}

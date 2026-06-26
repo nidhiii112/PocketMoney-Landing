@@ -6,7 +6,7 @@ function TermsConditions() {
   {
     title: "1. Introduction",
     content:
-      "Welcome to PocketMoney. By accessing or using our website, mobile application, and services, you agree to be bound by these Terms & Conditions. These terms govern your use of recharge services, bill payments, wallet services, and other financial features offered through PocketMoney.",
+      "Welcome to PocketMoney Square. By accessing or using our website, mobile application, and services, you agree to be bound by these Terms & Conditions. These terms govern your use of recharge services, bill payments, wallet services, and other financial features offered through PocketMoney.",
   },
 
   {
@@ -24,13 +24,13 @@ function TermsConditions() {
   {
     title: "4. Services Offered",
     content:
-      "PocketMoney provides services including but not limited to mobile recharge, DTH recharge, electricity bill payment, water bill payment, gas bill payment, FASTag recharge, subscription payments, wallet services, and other financial utility services.",
+      "PocketMoney Square provides services including but not limited to mobile recharge, DTH recharge, electricity bill payment, water bill payment, gas bill payment, FASTag recharge, subscription payments, wallet services, and other financial utility services.",
   },
 
   {
     title: "5. Transaction Authorization",
     content:
-      "By initiating a transaction through PocketMoney, you authorize us and our service partners to process the transaction on your behalf. Users must verify all details before confirming any payment.",
+      "By initiating a transaction through PocketMoney Square, you authorize us and our service partners to process the transaction on your behalf. Users must verify all details before confirming any payment.",
   },
 
   {
@@ -72,19 +72,19 @@ function TermsConditions() {
   {
     title: "12. KYC & Verification",
     content:
-      "PocketMoney may request identity verification, KYC documents, or additional information as required by law, regulators, banking partners, or payment service providers.",
+      "PocketMoney Square may request identity verification, KYC documents, or additional information as required by law, regulators, banking partners, or payment service providers.",
   },
 
   {
     title: "13. Service Availability",
     content:
-      "Although we strive to provide uninterrupted services, PocketMoney does not guarantee continuous availability. Services may be temporarily unavailable due to maintenance, technical failures, network issues, or third-party outages.",
+      "Although we strive to provide uninterrupted services, PocketMoney Square does not guarantee continuous availability. Services may be temporarily unavailable due to maintenance, technical failures, network issues, or third-party outages.",
   },
 
   {
     title: "14. Third-Party Services",
     content:
-      "Certain services available through PocketMoney may be provided by third-party partners, payment gateways, banks, and utility providers. PocketMoney shall not be liable for delays, interruptions, or failures caused by such third parties.",
+      "Certain services available through PocketMoney Square may be provided by third-party partners, payment gateways, banks, and utility providers. PocketMoney shall not be liable for delays, interruptions, or failures caused by such third parties.",
   },
 
   {
@@ -96,25 +96,25 @@ function TermsConditions() {
   {
     title: "16. Privacy & Data Protection",
     content:
-      "Your use of PocketMoney is subject to our Privacy Policy. We collect, process, and protect user information in accordance with applicable privacy laws and industry standards.",
+      "Your use of PocketMoney Square is subject to our Privacy Policy. We collect, process, and protect user information in accordance with applicable privacy laws and industry standards.",
   },
 
   {
     title: "17. Limitation of Liability",
     content:
-      "PocketMoney shall not be liable for indirect, incidental, consequential, punitive, or special damages arising from the use or inability to use our services, including transaction failures, service interruptions, or third-party issues.",
+      "PocketMoney Square shall not be liable for indirect, incidental, consequential, punitive, or special damages arising from the use or inability to use our services, including transaction failures, service interruptions, or third-party issues.",
   },
 
   {
     title: "18. Suspension & Termination",
     content:
-      "PocketMoney reserves the right to suspend, restrict, or terminate access to any user account without prior notice if fraudulent activity, misuse, legal violations, or security concerns are detected.",
+      "PocketMoney Square reserves the right to suspend, restrict, or terminate access to any user account without prior notice if fraudulent activity, misuse, legal violations, or security concerns are detected.",
   },
 
   {
     title: "19. Modifications to Terms",
     content:
-      "PocketMoney may update these Terms & Conditions from time to time. Updated versions will be published on the website and continued use of the platform constitutes acceptance of such modifications.",
+      "PocketMoney Square may update these Terms & Conditions from time to time. Updated versions will be published on the website and continued use of the platform constitutes acceptance of such modifications.",
   },
 
   {
@@ -126,7 +126,7 @@ function TermsConditions() {
   {
     title: "21. Contact Information",
     content:
-      "For questions regarding these Terms & Conditions, users may contact us through the Contact Us page, email support@pocketmoneysquare.com, or our official support channels.",
+      "For questions regarding these Terms & Conditions, users may contact us through the Contact Us page, email support@pocketmoneysquare.in, or our official support channels.",
   },
 ];
 

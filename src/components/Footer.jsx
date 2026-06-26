@@ -215,7 +215,7 @@ function Footer() {
 
               <div className="flex items-center gap-3">
                 <Mail size={18} />
-                <span>info@pocketmoneysquare.com</span>
+                <span>info@pocketmoneysquare.in</span>
               </div>
 
               <div className="flex items-center gap-3">

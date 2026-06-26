@@ -111,11 +111,11 @@ function ContactUs() {
             </h3>
 
             <p className="mt-4 text-slate-600">
-              info@pocketmoneysquare.com
+              info@pocketmoneysquare.in
             </p>
 
             <p className="text-slate-600">
-              help@pocketmoneysquare.com
+              help@pocketmoneysquare.in
             </p>
           </div>
 

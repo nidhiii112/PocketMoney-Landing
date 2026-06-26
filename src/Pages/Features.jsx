@@ -118,7 +118,7 @@ export default function Features() {
 
       <div className="flex justify-between items-center mb-6">
         <h3 className="font-semibold text-lg">
-          PocketMoney Wallet
+          PocketMoney Square Wallet
         </h3>
 
         <Wallet className="text-violet-600" />

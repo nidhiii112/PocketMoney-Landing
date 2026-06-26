@@ -229,7 +229,7 @@ function SupportCenter() {
 
 <FaqItem
   question="How can I contact support?"
-  answer="You can contact PayEase support via email, phone, WhatsApp, or by submitting a support ticket through this page."
+  answer="You can contact PocketMoney Square support via email, phone, WhatsApp, or by submitting a support ticket through this page."
 />
           </div>
 
@@ -248,7 +248,7 @@ function SupportCenter() {
           <ChannelCard
             icon={Mail}
             title="Email Support"
-            value="info@pocketmoneysquare.com"
+            value="info@pocketmoneysquare.in"
           />
 
           <ChannelCard
