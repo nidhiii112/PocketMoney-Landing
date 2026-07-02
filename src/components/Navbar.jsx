@@ -52,13 +52,13 @@ function Navbar() {
           {/* Desktop Buttons */}
               <div className="hidden md:flex items-center gap-3">
 
-      <Link to="/login">
+      <Link to="">
         <button className="px-5 py-2.5 rounded-xl border border-gray-200 hover:bg-gray-50 transition">
           Login
         </button>
       </Link>
 
-      <Link to="/register">
+      <Link to="">
         <button className="px-5 py-2.5 rounded-xl text-white font-medium bg-gradient-to-r from-indigo-600 to-purple-600 shadow-lg shadow-indigo-200 hover:scale-105 transition">
           Get Started
         </button>
