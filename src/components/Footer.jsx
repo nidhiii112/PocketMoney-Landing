@@ -110,7 +110,7 @@ function Footer() {
                 className="inline-block transition-transform duration-300 hover:scale-105"
               >
                 <img
-                  src="/src/assets/google-play.png"
+                  src={googlePlay}
                   alt="Get it on Google Play"
                   className="h-14 w-auto"
                 />
