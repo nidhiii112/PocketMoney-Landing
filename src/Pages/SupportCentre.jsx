@@ -248,7 +248,7 @@ function SupportCenter() {
           <ChannelCard
             icon={Mail}
             title="Email Support"
-            value="info@pocketmoneysquare.in"
+            value="info@pocketmoneysquare.com"
           />
 
           <ChannelCard

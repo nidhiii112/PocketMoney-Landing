@@ -55,7 +55,7 @@ function Footer() {
               <div className="flex gap-3">
 
                 <a
-                  href="https://facebook.com/yourpage"
+                  href="https://www.facebook.com/share/17AqbP4K4i/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-white/10 hover:bg-blue-600 transition-all duration-300
@@ -66,7 +66,7 @@ function Footer() {
                 </a>
 
                 <a
-                  href="https://instagram.com/yourpage"
+                  href="https://www.instagram.com/pocketmoneysquare?utm_source=qr&igsh=NGNobmVydWtvMXNl"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-900 transition-all duration-300 flex items-center justify-center"
@@ -75,7 +75,7 @@ function Footer() {
                 </a>
 
                 <a
-                  href="https://twitter.com/yourpage"
+                  href="https://x.com/pocketmoneysq"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full bg-white/10 hover:bg-sky-500 transition-all duration-300 flex items-center justify-center
@@ -215,7 +215,7 @@ function Footer() {
 
               <div className="flex items-center gap-3">
                 <Mail size={18} />
-                <span>info@pocketmoneysquare.in</span>
+                <span>info@pocketmoneysquare.com</span>
               </div>
 
               <div className="flex items-center gap-3">
@@ -230,7 +230,7 @@ function Footer() {
               <div className="flex gap-3 items-start">
                 <MapPin size={32} className="mt-" />
                 <p className="text-sm leading-relaxed">
-                  Omshrikant Finance Pvt. Ltd.
+                  Omshrikanth Finance Pvt. Ltd.
                   <br />
                   Plot No.- 571 KH No. 24/2 Basement,
                 
@@ -268,7 +268,7 @@ function Footer() {
         >
 
           <p className="text-slate-400">
-            © 2026 OMSHRIKANT FINANCE PRIVATE LIMITED. All rights reserved.
+            © 2026 OMSHRIKANTH FINANCE PRIVATE LIMITED. All rights reserved.
           </p>
 
           <div className="flex gap-6 text-slate-400">

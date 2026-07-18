@@ -326,7 +326,7 @@ duration-300
 
 
            
-              <Link to="/register">
+              <Link to="">
             <button className="bg-white text-violet-700 px-8 py-4 rounded-xl font-semibold flex items-center gap-2 mx-auto">
           Get Started
           <ArrowRight size={18} />

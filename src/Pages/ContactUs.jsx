@@ -111,11 +111,11 @@ function ContactUs() {
             </h3>
 
             <p className="mt-4 text-slate-600">
-              info@pocketmoneysquare.in
+              info@pocketmoneysquare.com
             </p>
 
             <p className="text-slate-600">
-              help@pocketmoneysquare.in
+              help@pocketmoneysquare.com
             </p>
           </div>
 
@@ -153,7 +153,7 @@ function ContactUs() {
             </h3>
 
             <p className="mt-4 text-slate-600">
-              Omshrikant Finance Pvt. Ltd. Plot No.- 571 KH No. 24/2 Basement,
+              Omshrikanth Finance Pvt. Ltd. Plot No.- 571 KH No. 24/2 Basement,
                 Kakrola Housing Complex- 110078
             </p>
               <br />

@@ -686,7 +686,7 @@ function PrivacyPolicy() {
 
                 <p>
 
-                  <strong>Address : Omshrikant Finance Pvt. Ltd.
+                  <strong>Address : Omshrikanth Finance Pvt. Ltd.
                 
                    Kakrola Housing Complex- 110078,  New Delhi, India </strong>
                   <br />

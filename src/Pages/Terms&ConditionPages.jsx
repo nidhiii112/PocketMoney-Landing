@@ -126,7 +126,7 @@ function TermsConditions() {
   {
     title: "21. Contact Information",
     content:
-      "For questions regarding these Terms & Conditions, users may contact us through the Contact Us page, email support@pocketmoneysquare.in, or our official support channels.",
+      "For questions regarding these Terms & Conditions, users may contact us through the Contact Us page, email support@pocketmoneysquare.com, or our official support channels.",
   },
 ];
 
