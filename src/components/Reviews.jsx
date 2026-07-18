@@ -5,7 +5,7 @@ function Reviews() {
   const reviews = [
     {
       text: "PocketMoneySquare made paying utility bills effortless. Clean UI, instant confirmation.",
-      name: "Priya Sharma",
+      name: "Priya Singh",
       city: "Mumbai",
       initials: "PS",
       color: "bg-pink-100 text-pink-600",

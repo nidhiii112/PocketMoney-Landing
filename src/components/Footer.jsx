@@ -30,7 +30,7 @@ function Footer() {
  
           <div>
 
-            <div className="w-24 h-24 bg-white rounded-3xl flex items-center justify-center">
+            <div className="w-25 h-25 bg-white rounded-3xl flex items-center justify-center">
               <img
                 src={logo}
                 alt="Pocketmoney Logo"
@@ -112,7 +112,7 @@ function Footer() {
                 <img
                   src={googlePlay}
                   alt="Get it on Google Play"
-                  className="h-14 w-auto"
+                  className="h-15 w-auto"
                 />
               </a>
             </div>
