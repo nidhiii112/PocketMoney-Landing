@@ -39,7 +39,7 @@ function PrivacyPolicy() {
 
             <p className="max-w-3xl mx-auto mt-6 text-lg text-white/80 leading-8">
               Your privacy matters to us. This page explains how
-              PayEase collects, uses, stores and protects your
+              Pocket Money Square collects, uses, stores and protects your
               information while using our services.
             </p>
 
